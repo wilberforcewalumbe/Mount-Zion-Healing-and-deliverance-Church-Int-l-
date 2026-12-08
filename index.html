@@ -1,0 +1,131 @@
+
+<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mount Zion Healing And Deliverance Church Intel - Bungoma</title>
+<style>*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui}body{background:#0f172a;color:#fff;padding:12px}button{cursor:pointer;border:none;border-radius:10px;padding:12px;font-weight:700}input,textarea,select{padding:12px;border-radius:10px;border:1px solid #334155;background:#1e293b;color:#fff;width:100%;margin:5px 0}.card{background:#1e293b;border:1px solid #334155;border-radius:14px;padding:14px;margin:10px 0}.top{background:linear-gradient(135deg,#fbbf24,#f59e0b,#7c3aed);color:#000;padding:18px;border-radius:14px;text-align:center}.nav{display:flex;gap:5px;flex-wrap:wrap}.nav button{background:#334155;color:#fff;flex:1}.nav button.on{background:#fbbf24;color:#000}.tab{display:none}.tab.on{display:block}.pill{background:#ef4444;color:#fff;padding:3px 10px;border-radius:20px;font-size:11px;font-weight:700}.verse{background:#fef3c7;color:#000;padding:12px;border-radius:10px;text-align:center;font-style:italic;margin:8px 0}#jitsi{width:100%;height:500px;border-radius:12px;overflow:hidden;background:#000;display:none}.linkBox{background:#0f172a;padding:12px;border-radius:10px;word-break:break-all;font-size:13px;margin:8px 0;border:1px dashed #fbbf24}.prayer{background:#0f172a;padding:10px;border-radius:10px;margin:6px 0;font-size:13px}.camFix{background:#fef3c7;color:#000;padding:10px;border-radius:10px;font-size:12px;margin:8px 0;text-align:center}</style></head><body>
+
+<div class="top">
+<h1>⛪ MOUNT ZION</h1>
+<h2 style="font-size:18px">HEALING AND DELIVERANCE CHURCH</h2>
+<h3 style="font-size:14px;letter-spacing:2px">INTEL • INTERNATIONAL</h3>
+<p style="font-size:12px;margin-top:6px">🙏 Healing • Deliverance • Breakthrough • <span class="pill">● LIVE</span></p>
+<p style="font-size:12px;margin-top:4px"><b>📍 Bungoma - Near Mayanja Kibuke</b></p>
+<p style="font-size:12px">📞 +254141830606 / 0737486795</p>
+</div>
+
+<div class="verse">"Njooni kwangu, ninyi nyote msumbukao na wenye kulemewa na mizigo, nami nitawapumzisha." - Mathayo 11:28 🙏</div>
+
+<div class="nav">
+<button onclick="showTab('live')" id="b-live" class="on">📹 LIVE - Ibada</button>
+<button onclick="showTab('prayer')" id="b-prayer">🙏 Maombi</button>
+<button onclick="showTab('give')" id="b-give">💰 Sadaka / Zaka</button>
+<button onclick="showTab('about')" id="b-about">⛪ Kuhusu Sisi</button>
+</div>
+
+<div id="t-live" class="tab on">
+<div class="card">
+<h3>📹 LIVE SERVICE - Ingia Sasa!</h3>
+<p style="font-size:13px">Mchungaji anahubiri LIVE kutoka Bungoma! Bonyeza kuingia!</p>
+<div class="camFix">📹 <b>Kabla Hujabonyeza:</b> Hakikisha umeruhusu Camera! Ukiona "Allow Camera?" bonyeza <b>ALLOW</b>! Kama unatumia file, weka kwenye Netlify kwanza - Camera haifanyi kwenye file!</div>
+<label>Jina Lako</label><input id="myName" placeholder="Mfano: Sharon - Bungoma">
+<label>Chagua Ibada</label><select id="roomName"><option value="Mount-Zion-First-Service-8am">🙏 Ibada Ya Kwanza - 8:00 - 10:00 AM</option><option value="Mount-Zion-Second-Service-11am">🙏 Ibada Ya Pili - 11:00 AM - 2:00 PM</option><option value="Mount-Zion-Wednesday-Prayer">Wednesday Prayer - 6:00 PM</option><option value="Mount-Zion-Friday-Deliverance">Friday Deliverance - 7:00 PM</option><option value="Mount-Zion-Morning-Devotion">Morning Devotion - 6:00 AM</option></select>
+<button onclick="joinMeeting()" style="background:#fbbf24;color:#000;width:100%">📹 INGIA KWENYE IBADA LIVE! (Ndani Ya Website)</button>
+<button onclick="openDirectJitsi()" style="background:#25D366;color:#fff;width:100%;margin-top:6px">📹 KAMA CAMERA HAIFANYI - BONYEZA HAPA - ITAFUNGUKA KWENYE TAB MPYA! ✅</button>
+<button onclick="testCamera()" style="background:#0088ff;color:#fff;width:100%;margin-top:6px">📷 JARIBU CAMERA YANGU KWANZA!</button>
+<div id="linkArea"></div>
+<div id="camTestArea"></div>
+</div>
+<div id="callArea" style="display:none">
+<div style="display:flex;justify-content:space-between"><b id="callTitle"></b><button onclick="leaveCall()" style="background:#ef4444;color:#fff">❌ Toka</button></div>
+<div id="jitsi"></div>
+<div class="card"><p>🔗 Link ya Ibada hii - Tuma kwa wengine!</p><div class="linkBox" id="currentLink"></div><button onclick="shareWhatsApp()" style="background:#25D366;color:#fff;width:100%">💚 Tuma Link Kwa WhatsApp</button><button onclick="copyLink()" style="background:#fbbf24;color:#000;width:100%;margin-top:6px">📋 COPY LINK</button><button onclick="openDirectJitsi()" style="background:#0088ff;color:#fff;width:100%;margin-top:6px">📹 Fungua Kwenye Jitsi Halisi - Tab Mpya</button></div>
+</div>
+<div class="card"><h3>🗓️ Ratiba Ya Ibada - Bungoma</h3><p style="font-size:13px;line-height:1.9">📅 <b>Jumapili - Ibada Ya Kwanza:</b> 8:00 AM - 10:00 AM<br>📅 <b>Jumapili - Ibada Ya Pili:</b> 11:00 AM - 2:00 PM<br>📅 <b>Jumatano:</b> Prayer & Healing - 6:00 PM<br>📅 <b>Ijumaa:</b> Deliverance Night - 7:00 PM<br>📅 <b>Kila Siku:</b> Morning Devotion - 6:00 AM<br>📍 <b>Mahali:</b> Bungoma, Near Mayanja Kibuke<br>📞 <b>Simu:</b> +254141830606 / 0737486795</p><a href="https://wa.me/254141830606?text=Karibu%20Mount%20Zion!%20Naomba%20direction%20za%20kufika%20Bungoma%20Mayanja%20Kibuke" target="_blank"><button style="background:#25D366;color:#fff;width:100%">📍 Niambie Direction - WhatsApp</button></a></div>
+</div>
+
+<div id="t-prayer" class="tab">
+<div class="card"><h3>🙏 Omba Maombi - Tutaombea!</h3><input id="pName" placeholder="Jina lako"><input id="pPhone" placeholder="Simu / WhatsApp"><select id="pType"><option>Healing - Uponyaji</option><option>Deliverance - Kufunguliwa</option><option>Breakthrough - Kazi / Biashara</option><option>Family - Familia</option><option>Other - Nyingine</option></select><textarea id="pMsg" placeholder="Andika ombi lako hapa... Mungu anakusikia!"></textarea><button onclick="sendPrayer()" style="background:#a855f7;color:#fff;width:100%">🙏 TUMA OMBI LAKO</button><p id="prayerMsg" style="font-size:12px;text-align:center"></p></div>
+<div class="card"><h3>🙏 Maombi Ya Wengine</h3><div id="prayerList"></div></div>
+</div>
+
+<div id="t-give" class="tab">
+<div class="card"><h3>💰 Sadaka / Zaka / Shukrani</h3><p style="font-size:13px">Mungu akubariki kwa kutoa! 🙏</p><label>Chagua Aina</label><select id="giveType"><option>Sadaka - Offering</option><option>Zaka - Tithe (10%)</option><option>Shukrani - Thanksgiving</option><option>Ujenzi Wa Kanisa - Building</option><option>Mission - Umisheni</option></select><label>Kiasi (KSh)</label><input id="giveAmount" placeholder="Mfano: 500"><label>Jina Lako</label><input id="giveName" placeholder="Jina lako"><button onclick="give()" style="background:#00ff88;width:100%">💚 TOA SASA KWA M-PESA</button><div class="card" style="background:#0f172a"><p><b>Lipa Kwa M-PESA:</b><br>📱 Till / Send Money: <b>+254141830606</b><br>📱 Mbadala: <b>0737486795</b><br>Jina: <b>Mount Zion Healing And Deliverance Church Intel</b><br>Baada ya kulipa, weka M-PESA Code!</p><input id="mpesaCode" placeholder="M-PESA Code - QK123..."><button onclick="confirmGive()" style="background:#fbbf24;color:#000;width:100%">✅ Nimelipa - Thibitisha!</button></div><p id="giveMsg" style="font-size:12px;text-align:center"></p></div>
+</div>
+
+<div id="t-about" class="tab">
+<div class="card"><h3>⛪ Kuhusu Mount Zion - Bungoma</h3><p style="font-size:13px;line-height:1.8">Karibu Mount Zion Healing And Deliverance Church Intel! Sisi ni kanisa la Healing na Deliverance hapa Bungoma.<br><br><b>Maono Yetu:</b> Kuleta watu wote kwa Kristo, kuponya wagonjwa, na kufungua waliotawaliwa.<br><br><b>Mchungaji Mkuu:</b> Pastor Wilberforce Walumbe<br><b>📍 Location:</b> Bungoma, Near Mayanja Kibuke<br><b>📞 Call:</b> +254141830606 / 0737486795<br><b>🗓️ Jumapili:</b> Ibada 1: 8:00-10:00 AM | Ibada 2: 11:00 AM - 2:00 PM<br><b>🌐 Blog:</b> walumbewilberforce.blogspot.com</p><a href="https://wa.me/254141830606?text=Karibu%20Mount%20Zion!%20Ninataka%20kujiunga!" target="_blank"><button style="background:#25D366;color:#fff;width:100%">💚 Jiunge Nasi Kwa WhatsApp</button></a><a href="tel:+254141830606"><button style="background:#0088ff;color:#fff;width:100%;margin-top:6px">📞 Piga Simu Sasa - +254141830606</button></a></div>
+</div>
+
+<script src="https://meet.jit.si/external_api.js"></script>
+<script>
+var api=null; var currentRoom=""; var prayers=[];
+try{ prayers=JSON.parse(localStorage.getItem('zion_prayers')||'[]'); }catch(e){}
+function showTab(t){ document.querySelectorAll('.tab').forEach(function(e){e.classList.remove('on')}); document.querySelectorAll('.nav button').forEach(function(e){e.classList.remove('on')}); document.getElementById('t-'+t).classList.add('on'); document.getElementById('b-'+t).classList.add('on'); }
+function createLink(){ var room=document.getElementById('roomName').value; var link=window.location.origin+window.location.pathname+"?room="+encodeURIComponent(room); document.getElementById('linkArea').innerHTML='<div class="linkBox">🔗 Link Ya Ibada:<br><b>'+link+'</b></div><button onclick="copyText(\''+link+'\')" style="background:#fbbf24;color:#000;width:100%">📋 COPY LINK - Tuma Kwa Watu!</button>'; }
+// ===== 📹 CAMERA FIX - IMEUNGANISHWA! =====
+function testCamera(){
+  document.getElementById('camTestArea').innerHTML='<p style="font-size:12px">📷 Inajaribu camera...</p><video id="testVideo" autoplay playsinline style="width:100%;border-radius:10px;background:#000;height:200px"></video>';
+  if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia){
+    document.getElementById('camTestArea').innerHTML='<p style="color:#ff8a8a">❌ Browser hairuhusu camera! Tumia Chrome na ufungue kupitia Netlify (HTTPS), sio file!</p>';
+    return;
+  }
+  navigator.mediaDevices.getUserMedia({video:true,audio:true}).then(function(stream){
+    document.getElementById('testVideo').srcObject=stream;
+    document.getElementById('camTestArea').innerHTML+='<p style="color:#00ff88">✅ Camera inafanya kazi! Sasa bonyeza INGIA KWENYE IBADA! 🙏</p><button onclick="stopTest()" style="background:#ef4444;color:#fff;width:100%">⏹️ Zima Test Ya Camera</button>';
+    window.testStream=stream;
+  }).catch(function(err){
+    document.getElementById('camTestArea').innerHTML='<p style="color:#ff8a8a">❌ Camera haikuruhusiwa: '+err.message+'<br><br>1. Bonyeza 🔒 kwenye juu ya browser<br>2. Weka Camera = Allow<br>3. Jaribu tena!</p><button onclick="openDirectJitsi()" style="background:#25D366;color:#fff;width:100%;margin-top:6px">📹 Jaribu Kwenye Jitsi Halisi - Tab Mpya</button>';
+  });
+}
+function stopTest(){ if(window.testStream){ window.testStream.getTracks().forEach(function(t){t.stop();}); } document.getElementById('camTestArea').innerHTML='<p>⏹️ Test imezimwa.</p>'; }
+function joinMeeting(){
+  var name=document.getElementById('myName').value.trim()||"Mgeni";
+  var room=document.getElementById('roomName').value;
+  currentRoom=room;
+  if(window.location.protocol==='file:'){
+    alert('⚠️ Unaifungua kama FILE! Camera haitafanya kazi kwenye file!\n\n1. Weka kwenye Netlify kwanza!\n2. Au bonyeza OK nifungue Jitsi halisi kwenye tab mpya!');
+    openDirectJitsi();
+    return;
+  }
+  if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia){
+    alert('❌ Browser hairuhusu camera! Ninafungua Jitsi kwenye tab mpya!');
+    openDirectJitsi();
+    return;
+  }
+  navigator.mediaDevices.getUserMedia({video:true,audio:true}).then(function(stream){
+    stream.getTracks().forEach(function(t){t.stop();});
+    startJitsi(room,name);
+  }).catch(function(err){
+    alert('⚠️ Camera haikuruhusiwa: '+err.message+'\n\nNinafungua Jitsi kwenye tab mpya - Huko bonyeza ALLOW ukiulizwa!');
+    openDirectJitsi();
+  });
+}
+function startJitsi(room,name){
+  document.getElementById('callArea').style.display='block';
+  document.getElementById('callTitle').innerText='📹 '+room+' - '+name;
+  document.getElementById('jitsi').style.display='block';
+  var link=window.location.origin+window.location.pathname+"?room="+encodeURIComponent(room);
+  document.getElementById('currentLink').innerText=link;
+  if(api) api.dispose();
+  try{
+    api=new JitsiMeetExternalAPI("meet.jit.si",{ roomName:room, width:'100%', height:500, parentNode:document.querySelector('#jitsi'), userInfo:{displayName:name}, configOverwrite:{startWithAudioMuted:false, startWithVideoMuted:false}, interfaceConfigOverwrite:{SHOW_JITSI_WATERMARK:false} });
+  }catch(e){
+    window.open("https://meet.jit.si/"+room, "_blank");
+  }
+  window.scrollTo(0,0);
+}
+function openDirectJitsi(){
+  var name=document.getElementById('myName').value.trim()||"Mgeni";
+  var room=document.getElementById('roomName').value;
+  var url="https://meet.jit.si/"+room+"#userInfo.displayName=\""+encodeURIComponent(name)+"\"";
+  window.open(url, "_blank");
+  alert('✅ Nimefungua Jitsi kwenye tab mpya! Ukiona "Allow Camera?" bonyeza ALLOW! 🙏');
+}
+function leaveCall(){ if(api) api.dispose(); document.getElementById('callArea').style.display='none'; document.getElementById('jitsi').style.display='none'; }
+function copyText(t){ navigator.clipboard.writeText(t).then(function(){ alert('✅ Link ime-copy!'); }); }
+function copyLink(){ var link=window.location.origin+window.location.pathname+"?room="+encodeURIComponent(currentRoom); copyText(link); }
+function shareWhatsApp(){ var link=window.location.origin+window.location.pathname+"?room="+encodeURIComponent(currentRoom); window.open("https://wa.me/?text="+encodeURIComponent("Karibu Mount Zion Healing And Deliverance Church Intel! ⛪🙏 Bungoma - Near Mayanja Kibuke. Ingia kwenye Ibada LIVE: "+link+" | Ibada 1: 8-10am, Ibada 2: 11am-2pm | Call: +254141830606"),"_blank"); }
+function sendPrayer(){ var n=document.getElementById('pName').value, m=document.getElementById('pMsg').value; if(!n||!m) return alert('Weka jina na ombi!'); prayers.unshift({name:n,type:document.getElementById('pType').value,msg:m,time:new Date().toLocaleString()}); localStorage.setItem('zion_prayers',JSON.stringify(prayers)); document.getElementById('prayerMsg').innerText="✅ Ombi limetumwa! Tunakuombea! 🙏"; renderPrayers(); document.getElementById('pName').value=''; document.getElementById('pMsg').value=''; }
+function renderPrayers(){ document.getElementById('prayerList').innerHTML=prayers.map(function(p){ return '<div class="prayer"><b>🙏 '+p.name+'</b> - '+p.type+'<br>'+p.msg+'<br><small>'+p.time+'</small><br><button onclick="alert(\'Amen! Tumemuombea '+p.name+'! 🙏\')" style="background:#a855f7;color:#fff;padding:5px 10px;font-size:11px;margin-top:4px">🙏 Amen - Ombea!</button></div>'; }).join('')||'<p>Hakuna maombi bado.</p>'; }
+function give(){ var amt=document.getElementById('giveAmount').value; if(!amt) return alert('Weka kiasi!'); alert('💚 Asante! Lipa KSh '+amt+' kwa M-PESA +254141830606 / 0737486795, kisha weka M-PESA Code! Mungu akubariki!'); }
+function confirmGive(){ var c=document.getElementById('mpesaCode').value; if(!c) return alert('Weka M-PESA Code!'); document.getElementById('giveMsg').innerText="✅ Asante! Sadaka yako imethibitishwa! Mungu akubariki sana! 🙏"; }
+window.onload=function(){ renderPrayers(); var p=new URLSearchParams(window.location.search); if(p.get('room')){ document.getElementById('roomName').value=p.get('room'); alert('🎉 Karibu Mount Zion Bungoma! Umepokea mwaliko wa Ibada LIVE! Weka jina lako na bonyeza INGIA!'); } };
+</script></body></html>
